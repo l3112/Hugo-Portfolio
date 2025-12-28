@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on morgan - lucas - runtcpip</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on morgan - lucas - runtcpip</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 27 Dec 2025 16:54:11 -0600</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Welcome! Welcome Welcome!</title>
+      <link>http://localhost:1313/posts/my-first-post/</link>
+      <pubDate>Sat, 27 Dec 2025 16:54:11 -0600</pubDate>
+      <guid>http://localhost:1313/posts/my-first-post/</guid>
+      <description>&lt;h1 id=&#34;a-fourth-portfolio&#34;&gt;A Fourth Portfolio?&lt;/h1&gt;&#xA;&lt;h2 id=&#34;its-more-likely-than-you-think&#34;&gt;It&amp;rsquo;s More Likely Than You Think&lt;/h2&gt;&#xA;&lt;h3 id=&#34;after-these-three&#34;&gt;after these three&lt;/h3&gt;&#xA;&lt;p&gt;&lt;a href=&#34;runtcpip.com&#34;&gt;Site&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;runtcpip.blogpost.com&#34;&gt;Blogger&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://morganlucas.techportfolio.dev/&#34;&gt;Signal-First&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

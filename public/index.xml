@@ -6,8 +6,15 @@
     <description>Recent content on morgan - lucas - runtcpip</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 27 Dec 2025 16:54:11 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 28 Dec 2025 15:00:57 -0600</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gallery Post</title>
+      <link>http://localhost:1313/posts/gallery-post/</link>
+      <pubDate>Sun, 28 Dec 2025 15:00:57 -0600</pubDate>
+      <guid>http://localhost:1313/posts/gallery-post/</guid>
+      <description>&lt;h2 id=&#34;images-from-bing&#34;&gt;Images from Bing&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;%5CgpImage.jpg&#34; alt=&#34;image&#34;&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Welcome! Welcome Welcome!</title>
       <link>http://localhost:1313/posts/my-first-post/</link>
